@@ -1,31 +1,56 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Dipto%20Howlader%20Prethul&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%2FML%20Engineer%20%E2%80%A2%20Backend%20Developer%20%E2%80%A2%20Automation%20Builder&descAlignY=58&descSize=17" alt="Dipto Howlader Prethul banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Dipto%20Howlader%20Prethul&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%2FML%20Engineer%20%7C%20Backend%20Developer%20%7C%20Automation%20Builder&descAlignY=58&descSize=17" alt="Dipto Howlader Prethul" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=Turning+trained+models+into+real+products;FastAPI+%7C+LangChain+%7C+LangGraph+%7C+TypeScript;Multi-agent+systems+and+LLM+apps;n8n+automation+and+clean+backends" alt="Typing animation" />
-
-<br />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dipto-howlader-prethul-603808333/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:howladerdipto18@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2c5364?style=for-the-badge&logo=githubpages&logoColor=white)](https://prethul.github.io)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prethul?tab=repositories)
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Turning+trained+models+into+real+products;FastAPI+%7C+LangChain+%7C+LangGraph+%7C+TypeScript;Multi-agent+systems+and+LLM+applications;n8n+automation+and+clean+backends" alt="Typing animation" />
 
 <br />
 
-![Profile views](https://komarev.com/ghpvc/?username=prethul&label=Profile%20Views&color=2c5364&style=flat-square)
-![Open to work](https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Bangladesh-006a4e?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/dipto-howlader-prethul-603808333/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:howladerdipto18@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00F5FF?style=for-the-badge&logo=githubpages&logoColor=black&labelColor=0d1117)](https://prethul.github.io)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-7B2FF7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/prethul?tab=repositories)
+
+<br />
+
+![Profile views](https://komarev.com/ghpvc/?username=prethul&label=Profile%20Views&color=7B2FF7&style=flat-square)
+![Open to work](https://img.shields.io/badge/Status-Open%20to%20Work-00F5FF?style=flat-square&labelColor=0d1117)
+![Location](https://img.shields.io/badge/Location-Bangladesh-006a4e?style=flat-square&labelColor=0d1117)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
-## About Me
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=420&height=50&lines=About+Me" alt="About Me" />
+
+</div>
 
 I'm a final-year **Computer Science and Engineering** student at **Uttara University**, Gazipur, Bangladesh, building toward a career in **AI/ML engineering**.
 
 What I enjoy most is taking a trained model and turning it into a real product: a clean **backend API**, a polished interface, and a **live deployment** that people can actually use. I also care about **AI/ML applications built for Bangladesh**, where practical, deployable solutions can make a real difference.
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>AI and ML</b><br />
+      <sub>LLM apps, multi-agent systems, RAG and model deployment</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Backend</b><br />
+      <sub>FastAPI, Node.js, JWT auth, MySQL and REST APIs</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Automation</b><br />
+      <sub>n8n workflows, webhooks and integrations</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 **Right now**
 
@@ -33,41 +58,43 @@ What I enjoy most is taking a trained model and turning it into a real product: 
 - Developing LLM and multi-agent apps with LangChain and LangGraph
 - Deepening Deep Learning and TypeScript
 
-**Open to**
+**Open to:** internships, junior AI/ML and backend roles, and collaboration on practical AI products.
 
-- Internships
-- Junior AI/ML and backend roles
-- Collaboration on practical AI products
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 <div align="center">
 
-## Languages, Frameworks and Tools
-
-<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,cpp,html,css,fastapi,mysql,linux&perline=10" alt="Languages and backend" />
-<br />
-<img src="https://skillicons.dev/icons?i=langchain,sklearn,tensorflow,pandas,numpy,git,github,vscode,postman&perline=10" alt="AI, ML and tools" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=620&height=50&lines=Languages+%7C+Frameworks+%7C+Tools" alt="Languages, Frameworks, Tools" />
 
 <br />
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,cpp,html,css,fastapi,mysql,linux&perline=10&theme=dark" alt="Languages and backend" />
+<br />
+<img src="https://skillicons.dev/icons?i=langchain,sklearn,tensorflow,pandas,numpy,git,github,vscode,postman&perline=10&theme=dark" alt="AI, ML and tools" />
+
+<br />
 <br />
 
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/LangGraph-2c5364?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/ChromaDB-FFDE2D?style=for-the-badge&logoColor=black" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&labelColor=0d1117" alt="n8n" />
+<img src="https://img.shields.io/badge/LangGraph-00F5FF?style=for-the-badge&logo=langchain&logoColor=black&labelColor=0d1117" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0d1117" alt="Gemini" />
+<img src="https://img.shields.io/badge/ChromaDB-FFDE2D?style=for-the-badge&logoColor=black&labelColor=0d1117" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0d1117" alt="Streamlit" />
 <br />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white&labelColor=0d1117" alt="SQLAlchemy" />
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white&labelColor=0d1117" alt="Pydantic" />
+<img src="https://img.shields.io/badge/JWT-7B2FF7?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=0d1117" alt="JWT" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black&labelColor=0d1117" alt="Render" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
-## Backend Engineering
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Backend+Engineering" alt="Backend Engineering" />
+
+</div>
 
 Most of my ML projects are built around a proper backend rather than a notebook. This is the architecture I usually follow:
 
@@ -89,15 +116,19 @@ flowchart LR
 - **Data layer:** MySQL databases with SQLAlchemy models and structured persistence.
 - **Integration and delivery:** LLM APIs and n8n webhooks connecting frontend, backend and automation, deployed live with environment-based configuration.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
-## Featured Projects
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Featured+Projects" alt="Featured Projects" />
+
+</div>
 
 ### Promptica-AI
 Multi-agent research system with search, reader, writer and critic stages, built with LangChain, Gemini and Tavily, with a Streamlit interface.
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-2c5364?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-00F5FF?style=flat-square&logoColor=black)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
@@ -108,7 +139,7 @@ AI healthcare booking platform with a symptom chatbot, structured output parsing
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-203a43?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-2c5364?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-7B2FF7?style=flat-square)
 
 [Live demo](https://medi-hub-ai-automated-booking-system1.onrender.com)
 
@@ -157,32 +188,36 @@ Deep learning implementations and experiments, built with Python and TensorFlow.
 
 <div align="center">
 
-[![Browse all repositories](https://img.shields.io/badge/Browse%20all%20repositories-%E2%86%92-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prethul?tab=repositories)
+[![Browse all repositories](https://img.shields.io/badge/Browse%20all%20repositories-%E2%86%92-7B2FF7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/prethul?tab=repositories)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
 <div align="center">
 
-## GitHub Activity
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=GitHub+Activity" alt="GitHub Activity" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=prethul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prethul&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="49%" />
+<br />
 
-<img src="https://streak-stats.demolab.com?user=prethul&theme=tokyonight&hide_border=true" alt="GitHub streak" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=prethul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00F5FF&icon_color=7B2FF7" alt="GitHub stats" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prethul&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5FF" alt="Top languages" width="49%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prethul&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+<img src="https://streak-stats.demolab.com?user=prethul&theme=tokyonight&hide_border=true&ring=00F5FF&fire=7B2FF7&currStreakLabel=00F5FF" alt="GitHub streak" width="100%" />
 
-## Let's Connect
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prethul&theme=tokyo-night&hide_border=true&area=true&color=00F5FF&line=7B2FF7&point=ffffff" alt="Contribution activity graph" width="100%" />
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Let%27s+Connect" alt="Let's Connect" />
 
 If you are building something in **AI, backend or automation**, I would love to hear about it.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dipto%20Howlader%20Prethul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dipto-howlader-prethul-603808333/)
-[![Gmail](https://img.shields.io/badge/Gmail-howladerdipto18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:howladerdipto18@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dipto%20Howlader%20Prethul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/dipto-howlader-prethul-603808333/)
+[![Gmail](https://img.shields.io/badge/Gmail-howladerdipto18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:howladerdipto18@gmail.com)
 
 If you like my work, consider starring a repository. Thanks for visiting!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" alt="" width="100%" />
 
 </div>
