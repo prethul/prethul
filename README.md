@@ -27,6 +27,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding on a computer" width="420" />
+
+</div>
+
 I'm a final-year **Computer Science and Engineering** student at **Uttara University**, Gazipur, Bangladesh, building toward a career in **AI/ML engineering**.
 
 What I enjoy most is taking a trained model and turning it into a real product: a clean **backend API**, a polished interface, and a **live deployment** that people can actually use. I also care about **AI/ML applications built for Bangladesh**, where practical, deployable solutions can make a real difference.
