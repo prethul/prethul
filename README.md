@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Dipto%20Howlader%20Prethul&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%2FML%20Engineer%20%7C%20Backend%20Developer%20%7C%20Automation%20Builder&descAlignY=58&descSize=17" alt="Dipto Howlader Prethul" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Turning+trained+models+into+real+products;FastAPI+%7C+LangChain+%7C+LangGraph+%7C+TypeScript;Multi-agent+systems+and+LLM+applications;n8n+automation+and+clean+backends" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Turning+trained+models+into+real+products;FastAPI+%7C+LangChain+%7C+LangGraph+%7C+TypeScript;Multi-agent+systems+and+LLM+applications;Document+AI%2C+OCR+and+invoice+extraction;n8n+automation+and+clean+backends" alt="Typing animation" />
 
 <br />
 
@@ -43,11 +43,11 @@ What I enjoy most is taking a trained model and turning it into a real product: 
   <tr>
     <td align="center" width="33%">
       <b>AI and ML</b><br />
-      <sub>LLM apps, multi-agent systems, RAG and model deployment</sub>
+      <sub>LLM apps, multi-agent systems, RAG, document AI and model deployment</sub>
     </td>
     <td align="center" width="33%">
       <b>Backend</b><br />
-      <sub>FastAPI, Node.js, JWT auth, MySQL and REST APIs</sub>
+      <sub>FastAPI, Node.js, JWT auth, MySQL, PostgreSQL and REST APIs</sub>
     </td>
     <td align="center" width="33%">
       <b>Automation</b><br />
@@ -60,6 +60,7 @@ What I enjoy most is taking a trained model and turning it into a real product: 
 
 **Right now**
 
+- Building an end-to-end **Document Intelligence System** (OCR, LLM extraction, validation, semantic search)
 - Building FastAPI backends with authentication and databases
 - Developing LLM and multi-agent apps with LangChain and LangGraph
 - Deepening Deep Learning and TypeScript
@@ -74,7 +75,7 @@ What I enjoy most is taking a trained model and turning it into a real product: 
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,cpp,html,css,fastapi,mysql,linux&perline=10&theme=dark" alt="Languages and backend" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,cpp,html,css,fastapi,mysql,postgres,linux&perline=11&theme=dark" alt="Languages and backend" />
 <br />
 <img src="https://skillicons.dev/icons?i=langchain,sklearn,tensorflow,pandas,numpy,git,github,vscode,postman&perline=10&theme=dark" alt="AI, ML and tools" />
 
@@ -88,6 +89,8 @@ What I enjoy most is taking a trained model and turning it into a real product: 
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0d1117" alt="Streamlit" />
 <br />
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white&labelColor=0d1117" alt="SQLAlchemy" />
+<img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black&labelColor=0d1117" alt="Drizzle ORM" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white&labelColor=0d1117" alt="Pydantic" />
 <img src="https://img.shields.io/badge/JWT-7B2FF7?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=0d1117" alt="JWT" />
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black&labelColor=0d1117" alt="Render" />
@@ -119,7 +122,7 @@ flowchart LR
 
 - **API design:** clean REST endpoints with typed request and response validation.
 - **Security:** JWT-based authentication and protected routes.
-- **Data layer:** MySQL databases with SQLAlchemy models and structured persistence.
+- **Data layer:** MySQL and PostgreSQL databases with SQLAlchemy and Drizzle models and structured persistence.
 - **Integration and delivery:** LLM APIs and n8n webhooks connecting frontend, backend and automation, deployed live with environment-based configuration.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
@@ -129,6 +132,28 @@ flowchart LR
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Featured+Projects" alt="Featured Projects" />
 
 </div>
+
+### AI-Powered Document Intelligence System
+End-to-end document processing pipeline that turns raw invoices into structured, validated data. It handles **PDF, image, Excel and CSV** files, runs **OCR**, extracts invoice fields with an **LLM**, validates the output, and stores everything in **PostgreSQL** with **semantic search**. It ships with a REST API, a frontend, automated tests and an evaluation report.
+
+```mermaid
+flowchart LR
+    A[Upload<br/>PDF / Image / Excel / CSV] --> B[Parsing and OCR]
+    B --> C[LLM Invoice Extraction]
+    C --> D[Validation]
+    D --> E[(PostgreSQL)]
+    E --> F[Semantic Search]
+    E --> G[REST API]
+    G --> H[Frontend]
+```
+
+![OCR](https://img.shields.io/badge/OCR-203a43?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM%20Extraction-7B2FF7?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square)
+
+[View repository](https://github.com/prethul/AI-Powered-Document-Intelligence-System)
 
 ### Promptica-AI
 Multi-agent research system with search, reader, writer and critic stages, built with LangChain, Gemini and Tavily, with a Streamlit interface.
