@@ -60,10 +60,10 @@ What I enjoy most is taking a trained model and turning it into a real product: 
 
 **Right now**
 
+- Building **BanglaAI**, a Bangla-first multi-model AI assistant (in development)
 - Building an end-to-end **Document Intelligence System** (OCR, LLM extraction, validation, semantic search)
-- Building FastAPI backends with authentication and databases
 - Developing LLM and multi-agent apps with LangChain and LangGraph
-- Deepening Deep Learning and TypeScript
+- Deepening Deep Learning, FastAPI and TypeScript
 
 **Open to:** internships, junior AI/ML and backend roles, and collaboration on practical AI products.
 
@@ -129,9 +129,19 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Featured+Projects" alt="Featured Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Highlight+Projects" alt="Highlight Projects" />
 
 </div>
+
+### BanglaAI
+Bangla-first multi-model AI assistant that brings several LLMs together in one interface, with a focus on making AI practical for Bangla speakers. Currently in active development.
+
+![Multi-Model](https://img.shields.io/badge/Multi--Model%20AI-7B2FF7?style=flat-square)
+![Bangla](https://img.shields.io/badge/Bangla--First-006a4e?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Development-F7931E?style=flat-square)
+
+[View repository](https://github.com/prethul/BanglaAI-tech)
 
 ### AI-Powered Document Intelligence System
 End-to-end document processing pipeline that turns raw invoices into structured, validated data. It handles **PDF, image, Excel and CSV** files, runs **OCR**, extracts invoice fields with an **LLM**, validates the output, and stores everything in **PostgreSQL** with **semantic search**. It ships with a REST API, a frontend, automated tests and an evaluation report.
@@ -155,7 +165,7 @@ flowchart LR
 
 [View repository](https://github.com/prethul/AI-Powered-Document-Intelligence-System)
 
-### Promptica-AI
+### AI-Powered Multi-Agent Research System
 Multi-agent research system with search, reader, writer and critic stages, built with LangChain, Gemini and Tavily, with a Streamlit interface.
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -165,40 +175,35 @@ Multi-agent research system with search, reader, writer and critic stages, built
 
 [View repository](https://github.com/prethul/AI-Powered-Multi-Agent-Research-System)
 
-### Medi-Hub
+### Medi-Hub: AI Automated Booking System
 AI healthcare booking platform with a symptom chatbot, structured output parsing, Google Sheets logging and automated Gmail confirmations, orchestrated with n8n.
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-203a43?style=flat-square)
 ![Automation](https://img.shields.io/badge/Automation-7B2FF7?style=flat-square)
 
-[Live demo](https://medi-hub-ai-automated-booking-system1.onrender.com)
+[View repository](https://github.com/prethul/Medi-Hub-AI-Automated-Booking-System) · [Live demo](https://medi-hub-ai-automated-booking-system1.onrender.com)
 
-### Bangladesh Delivery Time Prediction
-ML-powered delivery estimation with a FastAPI backend and an interactive Leaflet.js map.
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Leaflet.js](https://img.shields.io/badge/Leaflet.js-199900?style=flat-square&logo=leaflet&logoColor=white)
-
-### Titanic Survival Prediction
-Deployed ML web application that predicts passenger survival from a trained model.
+### AI-Powered Multi-Disease Prediction
+Streamlit application that serves several trained machine learning models for disease prediction from a single interface.
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7B2FF7?style=flat-square)
 
-[Live demo](https://titanic-prediction-ai.onrender.com)
+[View repository](https://github.com/prethul/AI-Powered-Multi-Disease-Prediction)
 
-### Generative-AI
-A module-by-module learning path through LLMs, prompt engineering, chains, runnables, document loaders and tools in LangChain.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" alt="" />
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+<div align="center">
 
-[View repository](https://github.com/prethul/Generative-AI)
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Implementations" alt="Implementations" />
 
-### Deep Learning
+</div>
+
+Hands-on learning repositories where I implement concepts from scratch and keep them organized for reference.
+
+### Deep Learning Implementation
 Deep learning implementations and experiments, built with Python and TensorFlow.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -207,15 +212,23 @@ Deep learning implementations and experiments, built with Python and TensorFlow.
 
 [View repository](https://github.com/prethul/Deep-Learning)
 
-### More projects
+### LangChain Implementation
+A module-by-module learning path through LLMs, prompt engineering, chains, runnables, document loaders and tools in LangChain.
 
-| Project | What it does |
-| --- | --- |
-| **Multi-Disease Prediction** | Streamlit app serving several trained ML models |
-| **Fake Currency Detection** | Wavelet feature extraction based classifier |
-| **Crop Recommendation** | ML recommendation app for farmers |
-| **AI Meeting Assistant** | Whisper transcription, LangChain, ChromaDB RAG and Streamlit |
-| **Piku AI Shop** | E-commerce site with n8n webhook order processing |
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+[View repository](https://github.com/prethul/Generative-AI)
+
+### FastAPI Implementation
+FastAPI practice repository covering REST API building blocks: routing, request and response validation with Pydantic, and backend fundamentals.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[View repository](https://github.com/prethul/FastAPI)
 
 <div align="center">
 
